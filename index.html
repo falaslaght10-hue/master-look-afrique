@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MASTER LOOK AFRIQUE - Votre boutique de vêtements et accessoires en Côte d'Ivoire.">
+<title>MASTER LOOK AFRIQUE | L'élégance à votre portée</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #faf9f6;
+  color: #171717;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #d6ad65;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 460px;
+  background: linear-gradient(110deg, #171717, #383027);
+  color: white;
+  padding: 100px 7%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero small {
+  color: #d6ad65;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 7vw, 65px);
+  margin: 22px 0;
+  line-height: 1.1;
+}
+
+.hero p {
+  color: #ddd;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d6ad65;
+  color: #171717;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+section {
+  padding: 65px 7%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.section-title p {
+  color: #777;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.category {
+  background: #25211d;
+  color: white;
+  text-align: center;
+  padding: 65px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.category h3 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.category span {
+  color: #d6ad65;
+}
+
+.products {
+  background: white;
+}
+
+.empty-products {
+  text-align: center;
+  padding: 45px 15px;
+  background: #faf9f6;
+  border: 1px solid #e5e0d8;
+  border-radius: 5px;
+  line-height: 2;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px 15px;
+  line-height: 2;
+}
+
+footer span {
+  color: #d6ad65;
+}
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 65px 7%;
+  }
+
+  .categories {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MASTER <span>LOOK</span> AFRIQUE</div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#homme">Homme</a>
+    <a href="#femme">Femme</a>
+    <a href="#nouveautes">Nouveautés</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+  <div class="hero-content">
+    <small>BIENVENUE CHEZ MASTER LOOK AFRIQUE</small>
+    <h1>L'élégance commence par votre style.</h1>
+    <p>
+      Découvrez une nouvelle vision de la mode.
+      Des vêtements et accessoires sélectionnés
+      pour celles et ceux qui recherchent la qualité.
+    </p>
+    <a href="#categories" class="btn">DÉCOUVRIR LA BOUTIQUE</a>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="section-title">
+    <h2>Nos univers</h2>
+    <p>Un style pour chaque personnalité.</p>
+  </div>
+
+  <div class="categories">
+    <a class="category" id="homme" href="#nouveautes">
+      <h3>HOMME</h3>
+      <span>Découvrir la collection →</span>
+    </a>
+
+    <a class="category" id="femme" href="#nouveautes">
+      <h3>FEMME</h3>
+      <span>Découvrir la collection →</span>
+    </a>
+  </div>
+</section>
+
+<section class="products" id="nouveautes">
+  <div class="section-title">
+    <h2>Nos nouveautés</h2>
+    <p>Les dernières sélections MASTER LOOK AFRIQUE.</p>
+  </div>
+
+  <div class="empty-products">
+    <h3>Notre collection arrive bientôt.</h3>
+    <p>Les nouveaux articles seront présentés ici.</p>
+    <p>Restez connectés !</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>La qualité avant tout</h2>
+    <p>
+      MASTER LOOK AFRIQUE : une ambition,
+      une vision et le goût de l'élégance.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h3>MASTER <span>LOOK</span> AFRIQUE</h3>
+  <p>Votre style, notre engagement.</p>
+  <p>Livraison à Abidjan et partout en Côte d'Ivoire.</p>
+  <p>© 2026 MASTER LOOK AFRIQUE. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
